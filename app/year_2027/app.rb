@@ -11,6 +11,10 @@ module RubyConf
           get do
             erb :"2027/placeholder"
           end
+
+          get '/accessibility' do
+            erb :"2027/accessibility"
+          end
         end
       end
     end

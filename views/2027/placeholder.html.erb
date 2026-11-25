@@ -11,7 +11,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <style>
     :root {
-      background: #1e1e1e;
+      background: white;
+      color: #1e1e1e;
       height: 100%;
       width: 100%;
     }
@@ -34,8 +35,7 @@
       justify-content: center;
       flex-direction: column;
       width: 100%;
-      height: 100%;
-      color: white;
+      /* color: white; */
       text-align: center;
     }
 
@@ -85,6 +85,20 @@
       font-size: 2rem;
     }
 
+    h3 {
+      font-family: "Bree Serif", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 1.6rem;
+    }
+
+    h4 {
+      font-family: "Bree Serif", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 1.4rem;
+    }
+
     p {
       font-family: "Noto Sans", sans-serif;
       font-optical-sizing: auto;
@@ -98,10 +112,53 @@
     content {
       margin: 0 3rem;
       max-width: 35rem;
+      display: flex;
+      gap: 2.5rem;
+      flex-direction: column;
     }
 
-    a {
-      color: white;
+    ul {
+      margin: 0;
+      padding: 0;
+    }
+
+    ul li {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul p {
+      font-size: 1.2rem;
+      text-align: left;
+    }
+
+    .speakers h4 {
+      text-align: left;
+    }
+
+    .speakers img {
+      max-width: 10rem;
+      border-radius: 3rem;
+      float: right;
+      margin-left: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .sponsors img {
+      text-align: center;
+    }
+
+    .sponsors .sapphire img {
+      max-width: 100%;
+    }
+
+    .sponsors .opal img {
+      max-width: 80%;
+    }
+
+    .sponsors .amber img {
+      max-width: 60%;
     }
   </style>
 </head>
@@ -123,15 +180,85 @@
     <p>
       Sharing wisdom and joy from Rubyists to the world.
       Early-bird tickets are <a href="https://ti.to/ruby-australia/rubyconf-au-2027" target="_blank">now available</a>, and the <a href="https://sessionize.com/rubyconf-au-2027/" target="_blank">call for proposals</a> is open.
-      Speakers and more details are coming soon!
     </p>
+
+    <div>
+      <h3>Speakers</h3>
+
+      <ul class="speakers">
+        <li>
+          <img src="/2027/images/speakers/jade-ambrose.jpg">
+
+          <h4>Jade Ambrose</h4>
+
+          <p>Jade is a software engineer and community organiser currently working in the internet shutdown and climate adaptation space. Their non-profit organisation Merri-bek Tech is working on a community network of local servers running web application, connected in a resilient P2P mesh.</p>
+
+          <p>Jade has a long history in Ruby development, having started the Melbourne Ruby meetups in 2004, run the Auckland meetups in 2006, hosted a Ruby podcast, and worked professionally in Ruby for over a decade.</p>
+        </li>
+
+        <li>
+          <img src="/2027/images/speakers/jenny-shen.jpg">
+
+          <h4>Jenny Shen</h4>
+
+          <p>Jenny is a Senior Developer at Shopify based in Ottawa, Canada. As a RubyGems.org maintainer, she helps maintain Ruby’s dependency ecosystem and is passionate about open source.</p>
+        </li>
+      </ul>
+    </div>
+
+    <p>
+      More speakers and details are coming soon!
+    </p>
+
+    <ul class="sponsors">
+      <li>
+        <h3>Sapphire Sponsors</h3>
+
+        <ul class="sapphire">
+          <li>
+            <a href="https://assemblyfour.com/" target="_blank"><img src="/2027/images/sponsors/assembly-four.png"></a>
+
+            <p><a href="https://assemblyfour.com/" target="_blank">Assembly Four</a> is a collective of sex workers and technologists on a mission to empower sex workers through technology. Sex workers are among the most marginalised, stigmatised groups in the world, and our goal is to create platforms where sex workers thrive, not just survive.</p>
+          </li>
+        </ul>
+      </li>
+
+      <li>
+        <h3>Opal Sponsors</h3>
+
+        <ul class="opal">
+          <li>
+            <a href="https://tech.bluet.hm/" target="_blank"><img src="/2027/images/sponsors/bluethumb.png"></a>
+
+            <p>Bluethumb's mission is to create the world's largest online art marketplace by transforming the way art is bought and sold. We connect artists with collectors nationwide and have recently expanded our platform to the US.</p>
+          </li>
+        </ul>
+      </li>
+
+      <li>
+        <h3>Amber Sponsors</h3>
+
+        <ul class="amber">
+          <li>
+            <a href="https://bugbop.com/" target="_blank"><img src="/2027/images/sponsors/bugbop.png"></a>
+
+            <p>Bugbop is a platform for running Bug Bounty programs, where ethical hackers (the good kind!) test your app for vulnerabilities and report them to you. It's a safer, smarter, and often cheaper way to secure your app.</p>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </content>
+
+  <footer>
     <p>
       <a href="https://confirmsubscription.com/h/j/809D057CE90261E7" target="_blank">Join our mailing list</a>
       <br>
       <a href="https://ruby.org.au/code-of-conduct" target="_blank">Code of Conduct</a>
       <br>
+      <a href="/2027/accessibility">Accessibility Statement</a>
+      <br>
       <a href="https://www.ruby.org.au" target="_blank">Ruby Australia</a>
     </p>
-  </content>
+  </footer>
 </body>
 </html>

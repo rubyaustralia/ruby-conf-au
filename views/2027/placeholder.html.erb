@@ -203,6 +203,14 @@
 
           <p>Jenny is a Senior Developer at Shopify based in Ottawa, Canada. As a RubyGems.org maintainer, she helps maintain Ruby’s dependency ecosystem and is passionate about open source.</p>
         </li>
+
+        <li>
+          <img src="/2027/images/speakers/marco-roth.jpg">
+
+          <h4>Marco Roth</h4>
+
+          <p>Marco is a passionate full-stack developer and a dedicated open-source contributor. He is the creator of Herb, an HTML-aware ERB parser and tooling foundation, and ReActionView, an experimental initiative exploring structured and reactive view rendering in Ruby. He has open-sourced, maintained, and contributed to numerous libraries in the Ruby ecosystem and was awarded the Rails Luminary Award in 2025.</p>
+        </li>
       </ul>
     </div>
 
@@ -260,5 +268,18 @@
       <a href="https://www.ruby.org.au" target="_blank">Ruby Australia</a>
     </p>
   </footer>
+
+  <script>
+  (function() {
+    const wrapper = document.querySelector("ul.speakers");
+    const children = Array.from(wrapper.children);
+
+    for(i = children.length - 1; i > 0; i--) {
+      const ri = Math.floor(Math.random() * (i + 1));
+      [children[ri], children[i]] = [children[i], children[ri]]
+    }
+    children.forEach(node => wrapper.appendChild(node))
+  })()
+  </script>
 </body>
 </html>
